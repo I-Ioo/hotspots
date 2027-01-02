@@ -1,74 +1,106 @@
-# 每日全部热点简报 · 2027-01-01
+# 每日全部热点简报 · 2027-01-02
 
-> 北京时间 2027-01-01 11:31 自动生成，共收录 52 条，栏目：今日潮流热榜、全球潮流热搜、社会、生活、健康、美食、天气、节日民俗、娱乐。
+> 北京时间 2027-01-02 11:04 自动生成，共收录 75 条，栏目：今日潮流热榜、全球潮流热搜、社会、生活、健康、美食、天气、节日民俗、娱乐。
 > 数据源：Google News 公开 RSS，仅供选题参考，写稿前请核实事实。
 
 ## 🔥 今日潮流热榜
 
-1. [积聚奋发向上力量 成就国家荣光梦想——运动员、教练员热议新年贺词](https://news.google.com/rss/articles/CBMidkFVX3lxTE9INmVIMUdreGZ1OHRGZHNJTVlRTzNNbXFXZlhCNVhlQS1OdHU3N1ptQTR6Y04yc3ZMejJ5c3NxcW9Dd3RQajdzYjJlTkpTWng0eFJWd0pibGFVTDdGR2NUWTB5d0p1RmVfT1JleVJYTmVSNmtoTlE?oc=5)（国家体育总局）
-2. [美国空袭哈瓦那后，亲美反对派却泼冷水，随后被古巴当局抓走，美方布局被打乱？](https://news.google.com/rss/articles/CBMiV0FVX3lxTE81ZUYyc0RrMUNqek1Qck5tOGoxdFpHdGFIOXZQcFVxNWVjNlViV3gxMU9aY2VOcVBMTGRDU3hfTEcwVjBBUnlCdWNlejBqR0JFYjlwM3FKbw?oc=5)（缅华网）
-3. [长春大冬会火炬传递启动](https://news.google.com/rss/articles/CBMigAFBVV95cUxQOHdnUU50SGhFMUk0MG41b19jVTFPY3o4ZExhc0J4NFQyRnhMMXZ3eTdsSWhSXzJoWkZMdTZQLUxWeXA0VkNjUXN4WEgxTE9NLS04S05hMGdEQTlPWkhMeTEtTExFR3JDbDdoN002cVFxb3Y3bDV6Wjg5MTNtWnNmVQ?oc=5)（新华网）
-4. [元旦假期首日浙江晴朗伴大风 明后天气温低迷早晚寒意明显](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5kazUxT19rRE02c3ByR0JzOUpQTmtnWlhkY21LR0tpOGhESWEyblN1TmhSR1A2X3VQd2RPOEdfYmhMQUFyN0pfOWk0UDRmYzZrcEFPM0lmSTE2dkVU?oc=5)（天气网）
-5. [铁路元旦假期运输启动 预计发送旅客7800万人次](https://news.google.com/rss/articles/CBMiZEFVX3lxTE93ODllT3dPRnFGS0Nyd1o5WWxNTk9kcEpfTmF3RGl3dHZOQnZFbHZBc0dhQUJFVVVFRFMzZldrNmd5MU1iX2lsRGxFM3FJZ2paOGpsNjhkUzYwbFgxeDc2M2RTR0k?oc=5)（中国青年网）
-6. [在应对“四大挑战”中把党治理好建设强](https://news.google.com/rss/articles/CBMifEFVX3lxTE1nRllCR09IUi1xRVdXc0tJcHNvSlFWMHI2TXVKSjlCRmlKdHpRU0s5dy00ZmhpNHdYUWpyLXpyUTkwbF9meDdINHVHYUpZNWZOYm9SM2FOaWhtenFNSFktR1RRb3pRZjAxTm5xaFRxSmJwRkhDY3E2VGxkYkU?oc=5)（求是）
-7. [新年首日天安门广场漫天白鸽腾空！全场合唱《歌唱祖国》](https://news.google.com/rss/articles/CBMigAFBVV95cUxOQXlOUl9lZHdzdWdSdGdoZU0yaEVzckNZZGNoa1Q5TTg3ZWJiekVWSkxIT256d0huNkVGYmdXbGhCb0tBMU5YVEZrUEVwYnZrSHZ3YUdZczlRdXlZVVJpU05TUEFqcUx0VWY0Z0RGbVNIN3YzcmkyUGV5N3hOLVRIQQ?oc=5)（北京日报）
-8. [医疗保障法今天正式施行 这部新法将如何影响你的就医保障](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9VVWJGSjZTMS14Uk9xb2R6elUwV3k3RWZ4Nmg0LVdldldsV2lfSWYwU256QURNTWZMbFoxdGpLclU4UnR0c3JBdGdXdloxdmxUVWdLVGdya0VXaElGN012czJMQmx4NGYx?oc=5)（中国新闻网）
-9. [前上海市委书记陈吉宁涉严重违纪违法 被罢免人大代表职务](https://news.google.com/rss/articles/CBMif0FVX3lxTE5YME1CM3ZHNlZhdll4MDl1akFSTFhpeV9Nb2N2ZUhITTFHRFExY1o4aUdBSWE5OWVudXRUVGxZWFhWX1NrMHJVdG52dElCaVN6VXFCc2FKZVN2dmVyeXhRcGN6S0F6Ql9jdUVGS1RUQ05qLXlrZktpZ0NwMTVoTXc?oc=5)（8world）
-10. [下午2点就来排队百余中外记者维港边等跨年烟花- 中国评论新闻](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9EWlJaZ09HSWhGeDBXSGpXaDg1Z25WNmVIVTZtcWhhSUs0djE5dmNoQ3VBQW11cGpnQzVIcjZub1pXNEFEQlFoMWhnaDh4RUtvYVI0XzhRWUVXMDUzaUc1WUlOaFJVejly?oc=5)（中國評論新聞）
+1. [立己达人、美美与共、同行大道](https://news.google.com/rss/articles/CBMiakFVX3lxTE5Sa1d2V0lYOUJJM0FtUTkxUm9aQ1VHWVhBQ0VqRmJ6THJfMUpVVmVvd2g3ZzNEOGNMNUlITUlRREJDczU0YzE2MHplQ3hhaHZMT1FsZHVzQWRRZ3BZa3JtUl9JTVJqT2lBS2c?oc=5)（中国共产党新闻网）
+2. [美官员称数十架美军军机参与对伊朗军事行动](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5uZFpPNzNvbV9KcjBWcWNaNnB3VGxFVUNHWU9ZaXYzc21PbnhWSUg1UUlzZER4ODFyb3BQaUtvQjJPMXphYVpQQzNpQTZRdWtaOUNfeGZwQkFwbnp6Vzd3TnlzS2NXVXhY?oc=5)（央广网）
+3. [重庆市举行元旦升国旗仪式](https://news.google.com/rss/articles/CBMijAFBVV95cUxPUnFfRHRRY1hjSExvM1piYjI0d2xPeDF5YUFKb3BfY1VxdTdfZ014eW80SERUcFVBM0U3bkZZWjVBdWJZZ21ibnRJOFhjYkkyeVBFbUJ6b3Y2RzlGYVB5ZmFhR2JqbFZUZXBBQ3JtOWZPQUwxcmE4cFZNOWRIckJpNWlBclFMZW5jeE1tVQ?oc=5)（搜狐网）
+4. [“新年第一碗臊子面，是咱热乎乎的暖心饭”（在现场·确保群众温暖过冬）](https://news.google.com/rss/articles/CBMiakFVX3lxTFBOZVRsb0hJMjRmY0VTSEV2LU1JNFpnaDVDOEdGR2tBclNNTHpkVTlsU2txNDNGT1FURTVleEE2RTF6TElWMWdoS3laR2ZXQWRZall0LWJESDQxbmcyb0UwOHgya0Q0Ul9xdUE?oc=5)（中国共产党新闻网）
+5. [17.3万人、增长13.4%！南京跨年夜如何把“人潮”兑成“消费”](https://news.google.com/rss/articles/CBMia0FVX3lxTE8xRDBIZXgtNDRuYWdxZkk1RXVWOFlmUmJxRnZjcW1FUzRHcmFTb3BtUEo4RVlPLTlsOHJhZldBZExWWmk0MkxNakRQZlJGMG5RUDBJTkVfR2VXcHRYLWQydHNTLXpWaG1uTzJZ?oc=5)（新华报业网）
+6. [伊朗外交部敦促地区国家不要协助美以袭击伊朗](https://news.google.com/rss/articles/CBMimgFBVV95cUxNWWgtZy1XcnZFQ1BqVHpGazZxWkQyR19nMDV0aDNfSGtKZnlNS0VqNnNHYkxZbk9xS0dtbHNYVW10cEpxZEs3YXN2bEpWcmlXTnRqVHdfaUo3d1hZTVFSSFVwd0V4LXJId0E3eUZ5VnZKc1ZMY0ZwSEczMGxqZmtwZW9aaFhKb1JLdXYtbVFmcVpNMVR4Y0Z1SHdn?oc=5)（新华网客户端）
+7. [宋涛致台湾同胞新年寄语：乘势而上 阔步向前](https://news.google.com/rss/articles/CBMie0FVX3lxTFBmRzE1WXB5ZHlVai1VZ2VyN2FodENla09JdTRYOFR5TWlTaHpxcG96WUF1SEVrSkhteElCdE92S2pBQWhaTVNQalY4SThyUXN2eVlRVjFiV00yZkdqWXdrclV1d0cxNnhMWGFBVEFsd2JrM3pZdlkwMTFrYw?oc=5)（新华网）
+8. [第四次全国农业普查现场登记工作全面展开](https://news.google.com/rss/articles/CBMijAFBVV95cUxQNnp6bTZNZEptQ1JUNnp4eWJMOG55cTY5SEJ5aXBXZFBfd1QxbExHY01KRWJVQndqUjNZZDdNcVNwUjBmekpNZEpmUl9SR0x0ZklCd0ljcFVVTUtfb2lVZ3hDY0ZKeE1QS3RMUS1LVEhzOE1PdHNORHhfLVVSdklFdjQ5bWNZSVBCRW5ZTA?oc=5)（搜狐网）
+9. [中国机电商会：必要时通过法律途径等维护车企合法权益](https://news.google.com/rss/articles/CBMia0FVX3lxTFBtS1NNVWlVTnYyWFBaekhPTjhtaGsxbVJPTVpkeWJMa21vd1FaNWdVa3pENmRkU1VpaU9qUFN0c2t5NVQ5STd6UVA5QlJlcXZLMzhpR2RXZzB5SHRVWHhKUUJ4bG5sSVJOZ0N3?oc=5)（联合早报）
+10. [2918对！元旦当天，上海结婚登记对数创30年新高](https://news.google.com/rss/articles/CBMiYEFVX3lxTE03Q1poUVJYZDNYWU82elU0Mmx4VS1SMWRwRDhzLVVZZjB4Q1NnSVRGRGRUdHVBNGJTZjl0ZlRZa1RNT0JFU1hSelhueDh2NV9mTXp1VlczTjVEVEozYWM2Qg?oc=5)（ThePaper.cn）
 
 ## 🌍 全球潮流热搜（Google Trends）
 
-1. ron desantis（搜索量 200+）
-2. gen z years（搜索量 200+）
-3. noah wyle（搜索量 500+）
-4. kris jenner（搜索量 500+）
-5. devin booker（搜索量 5000+）
-6. brazil（搜索量 500+）
-7. ricky martin（搜索量 200+）
-8. brooke valentine（搜索量 200+）
-9. phoenix suns（搜索量 10000+）
-10. marlo thomas（搜索量 500+）
+1. charlotte flair（搜索量 500+）
+2. santi aldama（搜索量 200+）
+3. punisher（搜索量 1000+）
+4. mark ruffalo（搜索量 200+）
+5. television show（搜索量 2000+）
+6. u.s. cuba（搜索量 5000+）
+7. charlize theron（搜索量 500+）
+8. collin murray boyles（搜索量 500+）
+9. bradley cooper（搜索量 1000+）
+10. c-130（搜索量 200+）
+
+## 社会
+
+- [2027，幸会~](https://news.google.com/rss/articles/CBMiaEFVX3lxTE81enFuT01YX1ZncDVWblRRajFmWUxiYm9sVlktQTNVaVdkbnU3VGhHYlJJblNyWVFwTjNiNDJFZ3Boc1UxaE05eGZIV2N0dG03TlNpUWZBaFBjNVVUUHRiVE5VdTBfUF81?oc=5)（中国新闻网）
+- [社会新闻](https://news.google.com/rss/articles/CBMiY0FVX3lxTE02ZEpFQnREY0lDTGd5aHhBMzJ4Y0NfaG5PcjdkYzNUZ2NsaGF6dHcxczFCZEQ1c1hFRmpOMmdWVzh4eFk4OGFidVMyU0Y0VUJacm5xOXp6NFJMLXRCQ3JRTVEwZw?oc=5)（秦皇岛新闻）
+- [33年半生坚守，获国家盖章认证](https://news.google.com/rss/articles/CBMib0FVX3lxTE9yQUMwam9aa01Ea2U5WHNCeXdMVGlpYUl6MUJWdm5qTGpfN3FMZVBBSVFPX3pQUkEyS2hqa1pIN0phRnVRY251OWlucWs5MmxrcnNMZFYyM0JlWWZ6bUU4ajYxckRub3BZc2p3Y1VJZw?oc=5)（胶东在线）
+- [北京人为什么到河北固安“扫货”？_社会新闻](https://news.google.com/rss/articles/CBMie0FVX3lxTFBwMWVraUVHYjM1S05RNmw2Z3ZmTl9Hc05UMkh6N2x4V1RncTJuNmIwU2E0TkNaUks2NXJwc1o1QkRqQWdpWFYtQzYtTkU2RUM1ZzRrMlNhdGJteHhLSDFhVkRBaGxfYml6bzZ4ODBSVnJtazBRNGdWNjZYZw?oc=5)（大众网）
+- [烟台发布2027年元旦春节暖冬消费行动计划](https://news.google.com/rss/articles/CBMib0FVX3lxTE9seWFxMzdVekg2T2xxOEt6cVVIVTB1ZVRCYTJrNHB3Y0VYSmdEcDJGend2Q0ZJRHRLRUM2eEczdU5NaS1DajlMVzNya21mX0JlZXktUy1aOEJhRy1zRWVWNFVjb25zMkVXelRBNFhadw?oc=5)（胶东在线）
+- [5元洗白AI内容，平添信任裂缝_社会新闻](https://news.google.com/rss/articles/CBMie0FVX3lxTE9tOHJaQlNFZW9vejFyTTlmSUFhaWhhMGNQblZLdVVCZU1oRi05VU9MTGE2NjVzdy1xc2tDSURHSkEzUWdWeDVxUk5FQndWbDItTFNTLVBPUENKNXlPYTlmamtmOWtqQ0VJd1dManhJWnZLSHVYd3o1Ui1PMA?oc=5)（大众网）
+- [燃气安全不松懈！秦皇岛华润燃气全员开展补安检，守护千家万户](https://news.google.com/rss/articles/CBMiY0FVX3lxTFB2em8xbG5vdG5oRTZxT0hwNVJsc1Rucms0aFNQekdnUkRhMElaOHVXb2FwNE9TUVFGLTY2cFFxTWVrdGc4LU9pYUt6S1I5cUZGVXBMek9vMEEzRW5FN3d4d0dWcw?oc=5)（秦皇岛新闻）
+
+## 生活
+
+- [高校“生活常识课” 走红背后](https://news.google.com/rss/articles/CBMiggFBVV95cUxOODRiRGdHdW11ejIyRF8tdDhQWTVhcmJzeHRRQ2ZoSk0wbGY1U3hzRlpuNlVnMUZLZVVteDFxZjZXSVU5QzVpTmpvZWhmOWFOQnhKT1ZuV1lCV0hTQ2VGdGRnbHNKODB0T3d6V0h1NzIwMVdpSzBtNm15aWF4V3IxbndR?oc=5)（天津日报）
+- [那些你早该知道的生活常识](https://news.google.com/rss/articles/CBMiVkFVX3lxTE8yNlZ5bXB4V2pobDNoYU1wSmdaWnEyM0J5Ni1GeXhaNGRwZW5yYjVCTFlKNTdKZnFXVTE3dFN4b0owWXBHVDFlbGN2bHBmY2ZHVkpOMXVB?oc=5)（腾讯新闻）
+- [拜托，真的稍微懂点生活常识吧 #第一次看到泡面能扯成这样# ​](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBTZHBhR2psMTlOWUMzX0xPM2c1VkxLOEt4UWZSWHBGR1Q4VDZPR1ppR25wOGlEdndoQ1lrcER1V2c0ajZqeU8zRTJUUkUzQ21FbUx5eldUdWFIS3V6b2J1WG5EMA?oc=5)（新浪网）
+- [王一楠吐槽高鑫生活常识弱 高鑫拍求生日记引热议](https://news.google.com/rss/articles/CBMib0FVX3lxTE9zbWR0OURMR0VidTRQUzZQdnZ0V2VwaDd5T2tDaWplYW5MdXJhdkxOZ0NqYXdiVGxveWxVZC1JcWtHY0VadU42LWhtYkxUQlBEUXVMUkU2Ni1WMmstUmVoZmRvSGtjT3NGd1BQQkZCaw?oc=5)（微博）
+- [很多人一直都不知道的生活常识，藏着满满的实用技巧，学会之后日常居家省心又省力](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBOakRzNkVWRW9nQk1DZTdRZk56WlNuZXhkWmVjalRiakpRZTB6N3A2dlkyekV0VkFWYUJzaTF1czhZWWlMWUgxaXRLamhsVHZqNGNibWFn?oc=5)（QQ News）
+- [高鑫家庭条件真的尔豪本豪！老婆王一楠回应：他生活常识偏弱](https://news.google.com/rss/articles/CBMiU0FVX3lxTFA2eUJNUGVHQjFwdTNEXzRnMkkxeE54djVsUTBhTlUyaDZ1cndTTHNmYXI2Vk14MnBWQnJhU3l2SUJJemxNV3djMVVocWV6N25EX28w?oc=5)（网易新闻客户端）
+- [台电测量员穿防晒装被青鸟当间谍 常识缺乏引争议](https://news.google.com/rss/articles/CBMicEFVX3lxTE5HS3A4eXQzWHgtVE42M1IwVExPYjBFMlZLd3lFdmt6aU9PSHl1QVBDb3VkNDlKM2NqQWY3VzVCcDJkRjIxYVBmZFRYZ0EzaVlvajdrLWZVTU1PVDJ4d3JfTDAyTW1Tczk0Vl9XWUt3THY?oc=5)（中华军事）
+- [一件羊绒的长期主义：章小蕙把“软黄金”讲成生活常识课](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9yYzh4SlRuUHdvcUhjdlZGVjl4ZGt6WHJJUnNuSzZFcF80RHNIa01CVk5KZFl2NDRpVTUwaDlncUFVN2gzTWtSVEc3Q1VmaGlSVllvN3VZVmU?oc=5)（Jiemian.com）
 
 ## 健康
 
 - [第二届华夏大健康养生文化大会在京举行](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBYT0IxZUZCUE9RWUNURkZTOHJNaUprVkcwWDBaLTA2eTJ5V2JIdVBnMUM0eXM1VW5HQURsWlRGbFE3ZlF5dU1QUEhzVEFUTk02cS1KdnAxb3R0ek56ZnBCTjN4Nnc?oc=5)（新京报）
 - [网络养生知识越多，科学健康信息反而更难辨别](https://news.google.com/rss/articles/CBMickFVX3lxTE9JOWlYbnE3N0xKUzhZSnd5bEhKaUJEQzhpV3dHeVZ5dFJRbnZKZzg3VlBkdGIwYlRGd1hfZldWQmtxZHR1dlJvYW8xRHN1dVN3cTljVzd6NlMwTWduX2lGeHdGeVBLSk91NEVqOC1NeUh3QQ?oc=5)（京报网）
-- [科城街道伍冈社区“养生游戏”让老年人动起来](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1haS1ZRTJfa1NjcGRuVVlUQ3FYV1AyNTZMb2ZnVnBkbktweFhhWlZOOFlTRndwV3UyTm1kaDJqNVhsRnhHWTZqdGRMOGpFZmxicDdjV2tGaGxRU0ctQTE2QlBMN1JNLUE?oc=5)（盐城要闻）
 - [第二届华夏大健康养生文化大会暨2026（御君方）数智赋能中药振兴与健康中国峰会在北京举行_产经_资讯频道](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9BUHlNUjYtX3FfbG82SHozWjFaMmNLakhmZlhXekZFVWlSWFctTVBCc2VzaEx1T1d3RHRseGotUWV0eVh4QjVvblFLYjdSaDB6TWk1WjlLb2tlYWJTUXkwRQ?oc=5)（信阳新闻网）
 - [南京栖霞长江村开展冬季健康养生主题全民阅读活动](https://news.google.com/rss/articles/CBMiekFVX3lxTE9uOEFXRWREY01wdTRKTjBfUEYwNktld2tvY0NUa1NCQk9EYS1yTW9mSjREUHRiQUdkSzZHYzVFalpidHVrTkZoRGgzRjhyam13QlQ1NDdUNHh4ZGhTQm5aV1h2NDhpX1oxcTZ1b1QtSnFHV0FQYzdmTFhn?oc=5)（紫牛新闻）
-- [【健康养生】到了宜 “藏” 时节，蓄精养阳，静待春生](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeUpFYnlod1JNRUpVSWcxTkswM3d3WUx1NVZtUDhLQ3lDb0c1Sm85WXlBOVgxYThxaUNtc0xaaHNmbnpQcEEtRmU0b08wZ2h6b0dzRVgxUk9zVkxkMnVITTJuQ2s2UXRwaGpEUkxnX1JLVWRVVEVNOGpMSkhSUXJodlkwWkpuYkVM?oc=5)（www.fsonline.com.cn）
 - [2026健康管理与轻养生论坛在海南博鳌举行](https://news.google.com/rss/articles/CBMimgFBVV95cUxNRU1xemdNQzVTV0FLVHFVQ0tpNmlyUDZYTWtCX24tcE9vbklmVG03anNoREU3MGRNTXVoTXYzQ1puWVlocUpZcDdYV2N4YWxKM3FxLUpZczNpMlpjblpBMDZoMHhEYnEzZHVFQkZ3cF9nUXlPaVp2QzlNRmhLcGtnaENCd1BJTjc0Wnk5VlhCNG5NMlVwUlJkdlRn?oc=5)（新华网客户端）
 - [科学与健康丨入冬巧养生 中医教你安稳过冬](https://news.google.com/rss/articles/CBMigwFBVV95cUxQUS1PNjlRbjhCSUZJMmNBei13UkdhN2RTMUV5VEtUQ1VBbk16WE1tX1lxWTNrOGJzT1pERUFpNHRyR2t4dlhCN0FNTUJsMFdrcEVlUWgtTXBBdFJFc092eXM2WTVURFNhemN1TW83LVh3Rndmcnp2WEpCbWhXQ2xYVEQ4QQ?oc=5)（新华网）
+- [决定未来健康与养生的6 大趋势](https://news.google.com/rss/articles/CBMiogFBVV95cUxNRTJBZkFEYTd1TlprZXlGbFU2RDc0VUFuR0dwdmdheXlMRjFaSU9SNHVWWWxxYmFsMWYxcjVYbkxlMWFWX3RpMFB5akRBcG9xMFIxTjMxVjcwcmxIVEpHTDduZWNfRXY0ZDBzZkdPeTVNMUxZRUlFV0xVZlVnWUR6WGdYX0FfaFlkT3d5T0F0R2FBQjFBcDlzeTA1UUttWngxQVE?oc=5)（World Economic Forum）
+- [每天坚持手指操，健康养生不复杂，动动手指活经络教你正确练](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qMEdOV2hNVm8ya0lLWllGTGhHUXB4NldLd3dZVkpUWGltNUZRMVZvWXdvUVA0N0dNZTdiNlRicnRLcXBsMG04TnJISXNnSkJ3ODREU05B?oc=5)（腾讯新闻）
 
 ## 美食
 
+- [“潮小食”三店同步开业，多元呈现潮州美食！](https://news.google.com/rss/articles/CBMijAFBVV95cUxPMVM1SW8wU05JMHVDX1dDOW03TkV3MkdwV0dlSlQ0cktNVG9JYWxSZFNjbTItWmhuWTlxNW01VEVndVE1aHB3QjNsSkFTZlhndGlRRF9PM2pjOUowd0lXR19SSFdkSk55bzlENU1QUEtWbW10djZpdWMwOFBGckpDRXpTbzFiYUYyaF83bQ?oc=5)（21财经）
+- [迎新年｜平谷神奇碳水美食市集开街](https://news.google.com/rss/articles/CBMiZEFVX3lxTE82Q1ZxWTBDVlFFeDd1UWJITUFsdFZEb19XYXE4TU82Z01sNktRNlZFX3VkS3pzTERIZXoxaU9IdmRlaG9jS1pyeGlKWTlydHBtcVNoejI1SGdoaU5RUjFiU3lHWWo?oc=5)（新京报）
+- [西宁城东：“品河湟百味·馍馍宴”美食体验活动举办](https://news.google.com/rss/articles/CBMiggFBVV95cUxQQjdZV1ctY0huVi1wcENaa3VrNVZEU3VUY28wWkNQOXRKMWZjVmpPSUNVRi1uc3lmREZXUE45SFVRQlh3X3lVYlpHT25ROGJyN1F5VGFEYUttaXhleWZZUDc2T0JqNEVReGdJUkFUaHczQW1PM1RFWkVoZTJNNEJUVE5B?oc=5)（新华网）
+- [逛大集 品美食 赏民俗 2027年潮州市新春促消费活动暨潮州・陕西大集开市](https://news.google.com/rss/articles/CBMib0FVX3lxTFBMSUVaaFJfMEZBYWg5UmRLYzR0eTlzTnVmSGRNbDRIV2dEVmd1aVlPSEhreTMzZkVfMXVjVXFSZGNvLWIyRXBOQi1VamVTcTg1UkJpVmsyblJ2TnYwTXE5T0x2N3JPS1V4SE5vRllvNA?oc=5)（潮州日报）
 - [2026年秋季学期 “美食与生活” 劳动实践课圆满结课](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIa1YzdkloVXJsZi1nVWl2bFhiaDF1Z0ZocUVEQWlITGNNbzdZYkxMNVNRR2RSRkd2YVN5anFQZFE3VndYcEpsUUdSN3dqZkRlbkMwcmdB?oc=5)（中国科大新闻网）
+- [全城票选“心头好” 宁夏石嘴山四大场景美食菜单出炉](https://news.google.com/rss/articles/CBMifEFVX3lxTE5yaF9yWWpNVEozMTVzRXc4eGxMNW84T0hlTG9DOFgxTF9PQlRVMEd3UmxEMEVYQWxxT2Y1b3c5NU5EclJVWmprdEpVb3NWbmd6NXlGRHhrclZtLXozb1BTS1Jva0xBYmpGYTRRTHFiSGI4QWJWZVpORVZWOF8?oc=5)（中国日报网）
 - [来山东过大年丨百味非遗齐聚济南！山东非遗美食荟元旦开集](https://news.google.com/rss/articles/CBMibkFVX3lxTE1nSXJob2VMMUR0QlZweTNCYU43MUFSamZtUEFHSDRCeWpTVkg1UG5PbEZwdjh4cF9MM0x0dW85MDZ2X19EVkUxejFKUnZ4MWhqcmhXc1VHSFB2aEg4SV9YbmxFTlFlSk5NdXVENHhB?oc=5)（央广网）
-- [山东非遗美食荟启动！邀您共享齐鲁年味](https://news.google.com/rss/articles/CBMia0FVX3lxTE1XMWxmUS1PY3l6YTNTemptSVlOck1NWG03SjM3aGNVOG5oQzdGbkZZLUFUd2RmWjJsWENaZU03SzFiWDlUWmlwVmZqSzY4WVNMTndLSXdXdHlnN1RYSzZFb3c3ZlpTYnI3VXlV?oc=5)（山东宣传网）
-- [健康汤医美食，年味自在乾坤——我院举办2027年元旦美食节活动](https://news.google.com/rss/articles/CBMif0FVX3lxTE52cHhJdllfTTA5cXF1OGFYTnlHbGpSd3ZzLTlSRVhTT2JNaDBndjZyS2cwaEhtaGw2bHVaSmpHVFlMSHQ5ZFRfRVNnQUhSenUtT1FWQnR3dG9HTjIycENVd1F0R1E0bGNZUXZsQ01LVDBINmh6VnJFOFZOVjZsLW8?oc=5)（北京日报）
-- [聚焦大湾区丨粤港澳大湾区“以食为媒”呈现非遗之美](https://news.google.com/rss/articles/CBMiekFVX3lxTFBRMko1d2d4emtrU3ZIcUxLY2pHTF96RlhUcFNNeFU1SzU2V0hPY2lrbFVlWjNlUExVRjB5RUZCbUlyUGdreXpyaFBGZDJxenVld3h4TG82ZS1TUHBGVHM0eVlIeHJrMEwyd3JyaEZVSGZtREJtSFJiLVhR?oc=5)（国务院港澳事务办公室）
-- [[新闻直播间]非遗美食迎新年 感受中餐魅力](https://news.google.com/rss/articles/CBMidkFVX3lxTE1tcElRd2FoVmYzVXd1OVhYdHV0S25tM0tRVWY2QTEwTzRiWk5jWXhmclNGOUxoeFkwQlNGUjZNbE5PSV9ZdmRleC00LXRkaHY2Tk1pYU0wWVpNSHM1VlhkY1luYXNablU3RmJiWnh0aFgzb1E2QXc?oc=5)（CCTV节目官网）
-- [从一颗青梅到一日美食 溜溜梅旗下爱开食首创“美食工场”新品类](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5IbGhPaFdXdUVRMVEwTlVyWkY0cUZNMVRBcUZSRE4xRTY2TXNXMVN6LXF5R1FuY0JCN1FtVE5IRkRLNUVYdE9ZbUVFNjJranVHYjVQZnd1Zng4T1R0elNneW15TC0wdw?oc=5)（东方财富）
-- [“一直想来重庆，美食和景点有很大吸引力！”贵州妹子和闺蜜约好跨年夜一起来心心念念的重庆，大赞重庆美食和景点有吸引力，当地人很热情](https://news.google.com/rss/articles/CBMie0FVX3lxTE8zb2NyRUNjN1B0MkhkSzE3TmY3bTNXaHFZWTZuUU5hZzYxR3hVcEFnX0VMWjB2SV9rblA1QWxVbGF3MHBEY0V1U0MyQUlPbFJfLUxvdjcyeFNHbGszcXROODNsclUtNGVoeUxTWEhCRWJQN0hPWm9GSXM0NA?oc=5)（华龙网）
+- [冰雪跨年、打卡“桃花羊”、享碳水美食……2027年平谷文旅热力开场](https://news.google.com/rss/articles/CBMickFVX3lxTFAwWFZRa2dTMXBSNEJHR2NwRmIwSGI0dzVveVhNLU5LY2FlNXB4eW83VTFJb3oyaEZuRE83eFAyZnUtY0dySFpxMjY5QWZZT3VwZFBfU0lMNXV0TkRHM1lPZWpUWE5kVW1jSUVmelFRbmJ1Zw?oc=5)（京报网）
 
 ## 天气
 
-- [小布说天气 | 谢谢你们又陪了小布一整年，2027继续同行](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRS1hMHJfbXhfaW8tMWhiTFNoemRYeG41UTNiUGo1bU1NRXU4MnMwcHVZYlczY0NrSGlkRjVBdEtvLUxCZC1iejhGYVQtTXItdnloajhvNlpaekpfN3F1ajZZbnI1VjVjLUtIREdSMVZNbEhUMTJQR1haTmQ4ajYzUjF3VEEyN09Lb25kQ2lIT1J2MVU4TFhyZUJJNVFqZGZ1SXF0WjMyNkFXUzJ3NVMxQ2thVHNpdjRZYklkcEtYd2hjSFZJVHBJM3FuQ0ZYdE94M3pmQl9hMA?oc=5)（新浪财经）
-- [降温、大风、降雨！元旦假期江西最新天气预报来了](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1JTEpwMzNleDB3aHR6VUhyNXZVMDFiQXVrTnRDeThmdllVWUpZeGJXdHdmazRWNzBFOWVEYVBhTDVORlZZUS1Pbmd3?oc=5)（凤凰网江西）
-- [中央气象台1月1日06时发布寒潮蓝色预警-视频](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1LVjJSaWFpdmJJdTZXTDVvTTZoNld1TTZILU4zOTA0VFlDdjVXXzVRbHFLMHZvbzVneFZtSTgzcldDa3ludmNNb1NVUTdSZVJjOTVTMXRPUUVwWC13cVBVLUZ3WQ?oc=5)（天气网）
-- [“北海道将再迎暴雪大风天气”，中国驻札幌总领馆郑重提醒](https://news.google.com/rss/articles/CBMic0FVX3lxTE1IS3NhUTdpRlBCREMweFk1T0VyQXI0dHpxZHRFalVJeS1rMGlBQlNFY2dObEtnQUI0X3hmSmpTUDlVMkM0RHppVzQyS25xM1RlZWt0U2xfRWZQaEU0SExnREdNYjNJMzhHN3dKa0tORURiaGM?oc=5)（观察者网）
-- [今天北京有大风降温天气 最低气温将创立秋以来新低](https://news.google.com/rss/articles/CBMieEFVX3lxTE9IMThza1NTU3lOUWc1NFp3WjNPb1N5WWQ3SUxvLTdKRy0tVEdENzlUUDEwR2g5N3BFUjRfc1A3eDdiX01XZ3lNNmprZm9vd2lHVTJOM2prYUR6WnJxc3dKVVVWQk1MZy1KcnRmd3JnUmZtVVhHb1RJLQ?oc=5)（央视网）
-- [武汉未来一周天气预报：跨年夜冷空气携雨雪来袭，3类人群出行该咋穿？+FAQ](https://news.google.com/rss/articles/CBMickFVX3lxTE0yLURqbUZnNDB1SGFhUTJIMXVqc1JwbWdVd3MtX05jUU40ZEZVbGpXeDNnM2FBYnZZTW5ENHV5enN0U1l4T3doRVNtbWtZaEtRaWpSYm9sdmEyMUdkVGtIT0RSdzdVYjBDQmREZXRyVmFFUQ?oc=5)（新浪网）
-- [关注跨年寒潮！新一轮寒潮天气蓄势待发](https://news.google.com/rss/articles/CBMijAFBVV95cUxPQnNuLXZMdE9PNURGQ2tIUTVVdVRuWGxvczdVbUM5TDM0MnY5TWZFN0NzLU1XWnlscVpDemgtM0ZYUnBOMkM2bXdtMmR2b1RXNjRKV1BnR21qN1dRb0ZGWnJSSDFkX1FBbWZtN1Q4cFlDNVVaYUFMVHlVWlhhZlNNdHBkWkVEcDVHNHVfWQ?oc=5)（搜狐网）
-- [跨年寒潮发力！未来三天中东部迎明显降温 南方阴雨天气频繁](https://news.google.com/rss/articles/CBMia0FVX3lxTE9fbmhZWWdIR2VnVExXWS1PSGpnWFIwTGNGRk1wVHNVWWlyd1FYSlRIdG9MWGhNb3pqaWZ5dTZVcDZaVkRqOXFkajdabkpGYVItZW9nSW1XUGxfQ1RER1lxcmxHbW05NjFGSkZF?oc=5)（中国网新闻中心）
+- [降温2-4℃！江西节后雨水上线，雨雪风险需警惕](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1pNER1THJYM3FtQlpNM0FaT3hRSFNia2d0a0xLMUNXZVM0Q2JNTXBBbGNZZ0hBS2E1amwtRlJuR1NGOFoxT2c4cVJ3?oc=5)（凤凰网江西）
+- [1月1日全国航空天气预报](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1QVGJmdE9UYTRGRGgzSk1LY0RCTFZ5OTlJT05IV254ZVBwSmozUFVDNk9jeUI2YjZ4MXZCQVZoUXlxek12VFJZTmtXcUwtc2EtSDE4TzlFTU9ualZkX2MwVkdILU4?oc=5)（天气网）
+- [最低-6.5℃、有结冰！强冷空气抵达！福建未来天气……](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcjVfLVdiYkthNUJfYlQ4c19Gb3ZaOGJ3NDR1WW01VmxDYkxCRHhWblh3aU1nU1NSYkZkeTVWOGhDUndOSV92M0kwbi01UU1iYVB4YWJXVkZLcDJ0ancyQ0tnVk4xRHRFU0hUc2lOWW00Z0h2Z3BkTHh6U2tlWlJIcVNqREFBSmtVZ2FjdVdfa1BwTjF2RWNnZkltcnc4Mkh3OWxXZTlNemlER2RkUTdQMkJMUk9pTjZUbTVUWUlfNjVFdHdXUVdmTk1vWlFjZEFPVF9obWc2Yw?oc=5)（新浪财经）
+- [岁末深冬，天气寒凉 ，2027平安健康常相伴](https://news.google.com/rss/articles/CBMickFVX3lxTFBNdkl6MDJaUHdnZTFZWE5WT2J0XzQ4UFJDMXZ3OFQwaDVPUS1Ub1VMLWd0Q3UtdzVSRTJ2d3RzWGFiSkVRb3pvYXhtcl9OQVQ5SWFvUF9iT2Utc0dQVzl1aEZMZ2p2YmJUdUpNMWZ1eExXZw?oc=5)（新浪网）
+- [冷空气加码！未来几天，云南多地有雨雪天气……](https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5S1d2OExGTmZLU0V6aEJFU0pfdmVKbXplQWg2VWxPZmdFZXA3V2lGbzZVUElZRGlWX3JpbWhJUHpoRmRRUFhfX1MwY053RjhZT2xWNHF5alkxdk9KLWt4Yg?oc=5)（ThePaper.cn）
+- [元旦假期寒潮影响持续 南方冷意回归北方寒意加剧](https://news.google.com/rss/articles/CBMigwFBVV95cUxPQTkzaE54RmdjTHFpclRpNDdyR3NCc0RjVHpTcUhZZ1F1d05RQ0ZQM0hZd1hTb1djVnZhUTZoWkM4TVhuSGxaUHVqQ3doQ2Fod25rX0Q0Mi1COFc4YmlmNHpURWVXUjU2RlhzM2RPdFpldXBNaHBiVkI1X3BCc2VJY1VKOA?oc=5)（新华网）
+- [漠河-44.2℃极寒天气现云海奇观 冰雪风光震撼人心](https://news.google.com/rss/articles/CBMicEFVX3lxTE96S1BWdGVmZ3FHWjJmNl9rVEgweFA3TXRjanIzYkl4eWQzWjhSLWJDOGdfMEtadTd0OTBTZk8zbkxVWHE1S1R5SEtNMHZRZi1rMGtraUc4eWtUN2xrTTlrSnNJd3RUM3FTRGVBUHZsWm8?oc=5)（中华网）
+- [今明两天烟台北部和威海有小雪，其他地区天气晴到少云](https://news.google.com/rss/articles/CBMijAFBVV95cUxQU29oZHhoWEpDUTYxdXNabE9zN1AzTDdwQnFsNngyb3hmVEd4QmViWHRVc1ZfRkd3aHB0ZlFOTUJUZzR1bXpwY1h3OXNBRkxhVkkzNXZfVEhrMGkyaXJiNmVVZEVFSzRGeHFnYTRqdHFSNjF3bFdraGNpWUVPWldhMFQzeFZTT0VmOVFkdA?oc=5)（搜狐网）
 
 ## 节日民俗
 
 - [读懂“时节里的中国” 巴楚以笔墨传承中华优秀传统文化](https://news.google.com/rss/articles/CBMigwFBVV95cUxQdUFwekVQaHZ6cFFleUJYX2kyN19wNWFWQk01VnJNTGwtcDVFTmtTd05leG5ZbWo1X2hOVURzZ1BpX3ZPNzU3MzV5T0dybVdtV0lkVnhXbGhGd3Q5VS0waUNvVkhJamV6WHFVendUM0xwVVNyczdUMHJ1dEZjdGFaLXhBbw?oc=5)（中新网·新疆）
-- [鹤壁市城乡一体化示范区教体系统开展冬至系列主题活动](https://news.google.com/rss/articles/CBMifEFVX3lxTE4tczZrSjFpQW1adDg1TDRmSUtpX3d4WVFGRWFibXN4R3RiYXRwWXNUTURHVDFjOWU4b3dWYlBWOXhrTktsbzFoM3Q3MndaNXhjY3lvYkFBMEZ2OE16bUE5cWJtWmRVck5OejFpRUpLZzBUcUlHYXh3aF83SG8?oc=5)（中国日报网）
 - [传承节气美 乌苏校园冬至活动精彩上线](https://news.google.com/rss/articles/CBMibEFVX3lxTE0xbHdiRXczOUFrWmJKS2NobzdQdzlpdnlWS0NiTm81d3kzcnpPVk4tTDhGeUt3VVBmcDdBNGZ0Yi1CNWtNcC1oVEtQd1J2eU1aUmNDZGVVczNDWU5DQTM5bXFnSXh5RHRPVXZNdw?oc=5)（伊犁日报）
 - [机器人领学八段锦，静安这场游园会有点潮](https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0QVpiTlJGTkhhRW5HUjNTUnczTFROdk1xLVdCSkVrTVh5V0NUZG1HVllydUdJRzBublJtdXVvQlpMcUw3amhFdzlEenlkMlVMZGlsUzJfM3hNem8?oc=5)（上观）
 - [茌平各地开展多彩民俗活动庆冬至](https://news.google.com/rss/articles/CBMiTEFVX3lxTFB4aTc3VHdBcTN3X1YtQzBQaGRuNG9Qa2NDX1lyQlVhZDB0eVZxMmhNRC1jVzBHZlVhX2ZLZVR0SFFmUy1wUUF4ZGtyYkg?oc=5)（凤凰网）
 - [传统节日的公共文化空间再造](https://news.google.com/rss/articles/CBMif0FVX3lxTE9OaTFLS3hrVVZqeXpCRDRvaWd3enFNVGVjUGdKd3pQUDgxWHN5c242Um1xWXByMngycU9Hc1k5dzlZVUJ3R2JkenNJVDJ1Uy1XLVE1SmVSVlNBOW56U29NeEVVQzUzRVowOVhIdHdib3hSSHJzWmtfUUlKMDJmeUE?oc=5)（人民日报）
 - [盐城市亭湖区五星街道印汽社区开展啃秋主题活动](https://news.google.com/rss/articles/CBMijAFBVV95cUxNYWJQT21wMFRMNWZ3cE81bXlFRUZZc0hlbUdONkRoU2dPN0JkT3NkUFo1c1k4cFUwZU9CTkZ0MWVrT004V0RjNXFMVWtoWGJ3TFFZWUhhTmxXVlhWLTI2MVRoN09JT0RGRE41dU9oc3MzNHRYUXo1ZTR1bVFVdDVHb2VtYkZCODZjNXAyZQ?oc=5)（搜狐网）
 - [田兆元：清明是一个充满生命力的节日](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tUHRyVXB0dWk5RHh1dE02dm95MW12YjgyOGhrcDg4TVR5VzdzNzNaT0FScGhpTG02NFpHVmNRZ2VPcHdfdXZSOURScE5zSVJVX0Y5VTlB?oc=5)（华东师范大学）
+- [来源：文化和旅游部政府门户网站](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1VKXzVCYVl6eEw5MW4tWFRjRk5wWnBYYVFOTkFfOFEtd3g4cWplMFYxc2dlRW5LNVBwNk5RTDdTS3Z3UWpGeUpnS3NjTlFEcmZtNW1wMV9VN3Ztc2M3VGNiRlNneDJGUlhURzc1ektLQjdVcmxGRHh1SENpWmZFNUVSWFFxbzNYY1duYUxSS0I?oc=5)（中华人民共和国文化和旅游部）
+
+## 娱乐
+
+- [baby：大家千万不要黑我 |Angelababy|直播切片|娱乐明星| ​](https://news.google.com/rss/articles/CBMic0FVX3lxTE96N1BCQWJLNUtTS19hdU9GU2RMc3ExenlHZHdUZXpnc0JQMVZJWlEwMnExZDJ4SFc3dW93SU5qdDBTYmZFXzQwTDFmVXFqZ2NCX2dySW1fWXl6bWhoZ25oOXZycmRkU2VrV2loOU5KUFRvem8?oc=5)（新浪网）
+- [科学传播何以娱乐化](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9lbzVLVzB6SEZORFNLZGRHV3ExXy1acGc3WHNwSEZ0cHIzRlVlUGt2ODF6aFBUSk9jWXg1UDF1bENNVEF2ZFVuU056OHhLYTZBcWhvcUxkN0VOOC05RDROLVJLLUE?oc=5)（新京报）
+- [唐嫣2027第一天红装写真状态绝了|娱乐明星](https://news.google.com/rss/articles/CBMickFVX3lxTE9DSWhhUm9tMFVoRHhSZ3djT1htblU2WVdjZ0Y4bUVQNWVuMTdXTUt1VjUyeThyb2hzU0VtUFlxUjJTa2RXUDBTeVNHaEJ3MGtFWFFrU19MZldlOUJMcHk0UUtfS1Z3a09MeHFqajFGZmVJdw?oc=5)（新浪网）
+- [74年出生的10位女明星，谁巅峰颜值“相对最高”？谁巅峰颜值“相对垫底”？](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ZWElNRGR5SEVJZU0xMEdvbURGbUZYVTEzdWpkQ3VQcGxaXzd4RGVreVVHQXMyUllZY1d5R0lOVEZvei1zV0dVZUdrbzA2Zw?oc=5)（虎扑体育网）
+- [质疑《该死的温柔》RAP版本 关联娱乐明星话题](https://news.google.com/rss/articles/CBMibEFVX3lxTE5admhIUTJYdU44NFlfQzJhbUtmR0JmNlBMTmdBVGZRZnZfeExMSlBtTGRyWU9XelJNU0VxcUxMY29pUjBkRTJXRGVxalBfeHNxZERYS2IzMkY5NUZ4U1lPdmV6Q0V4UDlyM2FuUA?oc=5)（微博）
+- [麒麟网娱乐,娱乐资讯,影视内容,明星动态,文娱产业,网络平台](https://news.google.com/rss/articles/CBMiakFVX3lxTE5MM09xeTJaVDlUajZDY3czdjR6T3c3cHhFdTk4bGNTZFJLS21VeHVMaWoxWUVvS1BlekN0dHgweHdxdWpUZ1prSXpINXNQLTliWDVDUXJfQmN2X09EOWhReE1hM0hBdWQtc1E?oc=5)（华龙网）
+- [鞠婧祎精致的红裙子|娱乐明星](https://news.google.com/rss/articles/CBMic0FVX3lxTE01cmFOSUxuanFkSTI0dE5aVnVGZHNSM09yWHRqRHctX3ZTYkg4czA2d0dYTml2eDA2MGZiRjRXclhGQktZbG1Bb2lOdHVCQTloWUFtWlJ6UlViV09abXFKX0d3cGZCQjdwdlljWjhoNkhZcEU?oc=5)（新浪网）
+- [【娱乐吃瓜】迎接收成、突破与新生命 三组本地艺人这样迈向2027年](https://news.google.com/rss/articles/CBMib0FVX3lxTE9UZVE2Vl9heDg2NWQwd0cyVXpkVExWcWlkNEFjWE1tbVVIOW9ZWlY0b1c4RTZJMXN5b1lMVlBlajNIZHJUUlc1TWFtLTVkSnZRNk1VMEd0Ry1vbVVsSmY2bFpraC1LR2ZlNFhnd0xqcw?oc=5)（联合早报）
